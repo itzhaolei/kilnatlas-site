@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://kilnatlas.maple.xin/delete/">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <title>Archive, delete and recover tiles · KilnAtlas</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <div class="identity">
+        <a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>KilnAtlas</a>
+        <span class="flag">Field guide</span>
+      </div>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../support/index.html">Support</a></li>
+          <li><a href="../privacy/index.html">Privacy</a></li>
+          <li><a href="#main" aria-current="page">Deletion</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <div class="intro">
+      <p class="eyebrow">Studio guide &nbsp; / &nbsp; Deletion</p>
+      <h1>Keep, remove or recover</h1>
+      <p class="lead">To put a tile aside, archive it. To keep the notes but remove an image, detach the photo. Check for a usable copy before deleting anything you may need again.</p>
+    </div>
+    <div class="reader">
+      <nav class="jump" aria-label="On this page">
+        <p class="eyebrow">On this page</p>
+        <ul>
+          <li><a href="#archive">Archive a tile</a></li>
+          <li><a href="#photos">Remove a photo</a></li>
+          <li><a href="#undo">Delete and undo</a></li>
+          <li><a href="#restore">Recover from a file</a></li>
+          <li><a href="#outside">Copies outside the app</a></li>
+        </ul>
+      </nav>
+      <div class="chapters">
+        <section id="archive">
+          <h2>Archive a tile and bring it back</h2>
+          <p>Open a tile such as KA-011 in <strong>Collection</strong>. In the three-dot <strong>Record actions</strong> menu, choose <strong>Archive record</strong>. The tile leaves active lists and matrices. It remains in the complete export.</p>
+          <p>In <strong>Studio → Archived records</strong>, tap <strong>Return to collection</strong> for that tile. A plan stays editable. The conditions on a recorded tile stay locked.</p>
+        </section>
+        <section id="photos">
+          <h2>Remove the photo, keep the tile</h2>
+          <ol>
+            <li>Choose <strong>Record actions → Edit plan</strong> for a plan or <strong>Photo &amp; observation</strong> for a recorded tile.</li>
+            <li>In <strong>Selected evidence</strong>, tap <strong>Remove photo</strong> and <strong>Save</strong>. To swap images instead, choose <strong>Replace selected photo</strong> and save.</li>
+            <li>To clear unused files, choose <strong>Studio → Remove unused photo copies</strong>. Check that you no longer need them before confirming <strong>Remove unused copies</strong>.</li>
+          </ol>
+          <p>A newly selected image stays in memory until you save. Discarding the edit drops the draft. Saving a replacement or detaching an image can leave a JPEG in the app. Cleanup keeps copies used by any record, including archived tiles, or needed for Undo. You cannot undo cleanup.</p>
+          <p>The original in Photos and any <a href="../privacy/index.html#sharing">copies in exported files</a> are separate.</p>
+        </section>
+        <section id="undo">
+          <h2>Delete a record and use Undo</h2>
+          <p>Check the code and source first. For example, deleting a practice copy called KA-011-P leaves its source KA-011 intact. Open the copy, choose <strong>Record actions → Delete record</strong>, then confirm <strong>Delete record</strong>. Choose <strong>Cancel</strong> to keep it.</p>
+          <p class="notice"><strong>Deleted the wrong tile?</strong> Tap <strong>Undo</strong> at the bottom immediately. Only the most recent deletion can be reversed, until the next deletion or the end of the app session.</p>
+          <p>Deleting a source leaves other plans, copied notes and imported records in place. A plan may show <strong>Source record ID</strong> when the source is unavailable. Check those copies individually. A matching code will not repair the link.</p>
+        </section>
+        <section id="restore">
+          <h2>Recover from a collection file</h2>
+          <p>Before moving devices or deleting the app, choose <strong>Studio → Export complete collection</strong>. Keep the JSON file somewhere private that you can still reach. A single-record export can omit the source tile.</p>
+          <ol>
+            <li>In a working collection, open <strong>Studio</strong>. Choose the collection import option and select your saved JSON file.</li>
+            <li>Check the record and photo counts, up to 12 original and proposed labels, and the count of <strong>Incoming records matching an existing ID or label</strong>. Choose <strong>Cancel</strong> if you picked the wrong file.</li>
+            <li>For one record, choose <strong>Import as 1 new copy</strong>. For a larger file, confirm the number of new copies. Check the imported records and photos before removing any originals.</li>
+          </ol>
+          <p>Import creates fresh identifiers and adds <strong>-I</strong> to each code. Long codes are shortened to fit 120 characters. A number before <strong>-I</strong> distinguishes otherwise matching codes. Nothing is merged or overwritten. Import a plan and source together to keep the new pair linked. Repeating an import creates more copies. Undo cannot reverse the entire import.</p>
+          <h3>If recovery fails</h3>
+          <p>Each import and export must fit in 100,000,000 bytes, including encoded photos. The resulting library can have at most 10,000 records, including archived tiles. Leave enough free slots for every record in the file.</p>
+          <p>New labels and reprocessed photos can make a copy larger. A file close to the limit may be refused even if the original fits. Keep the original. In a working library, use <strong>Record actions → Export this record</strong> for individual tiles. Check every file before deleting any source. If the collection changes during review, select the file again.</p>
+          <p class="notice"><strong>Collection needs attention?</strong> Keep the app installed and preserve your backups. Unlock the device and reopen the app. While the library cannot be read, saving, import, export and photo cleanup are blocked to protect existing files. Import cannot repair the unreadable library. Use the help links on that screen or <a href="../support/index.html#contact">contact the developer</a> without attaching your files.</p>
+        </section>
+        <section id="outside">
+          <h2>Copies outside the app</h2>
+          <p>Deleting the app removes its local collection. Reinstalling alone cannot recover it. Review original photos, device backups, cloud folders, exported feedback and copies shared with others separately. KilnAtlas cannot erase a recipient’s copy.</p>
+          <p>There is no KilnAtlas account or server copy of the library to delete. For a question about a website visit or to request deletion of correspondence, email the KilnAtlas developer at <a class="email" href="mailto:itzhaolei@foxmail.com">itzhaolei@foxmail.com</a>. Do not send your library, photos or private records.</p>
+          <p><a href="../privacy/index.html#contact">Read about privacy requests</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <div><strong>KilnAtlas developer</strong><br>Support and privacy requests<br><a class="email" href="mailto:itzhaolei@foxmail.com">itzhaolei@foxmail.com</a></div>
+    <a href="#main">Back to top</a>
+  </footer>
+</body>
+</html>
